@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-branding">
+        <span class="material-icons">dashboard</span>
+        <h1>Dashboard</h1>
+      </div>
+      <nav class="sidebar-nav">
+        <ul class="nav-primary">
+          <li class="nav-item active">
+            <span class="material-icons">home</span>
+            <a href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <span class="material-icons">person</span>
+            <a href="#">Profile</a>
+          </li>
+          <li class="nav-item">
+            <span class="material-icons">chat_bubble</span>
+            <a href="#">Messages</a>
+          </li>
+          <li class="nav-item">
+            <span class="material-icons">schedule</span>
+            <a href="#">History</a>
+          </li>
+          <li class="nav-item">
+            <span class="material-icons">task_alt</span>
+            <a href="#">Tasks</a>
+          </li>
+          <li class="nav-item">
+            <span class="material-icons">groups</span>
+            <a href="#">Communities</a>
+          </li>
+        </ul>
+        <ul class="nav-secondary">
+          <li class="nav-item">
+            <span class="material-icons">settings</span>
+            <a href="#">Settings</a>
+          </li>
+          <li class="nav-item">
+            <span class="material-icons">help_outline</span>
+            <a href="#">Support</a>
+          </li>
+          <li class="nav-item">
+            <span class="material-icons">verified_user</span>
+            <a href="#">Privacy</a>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- Header -->
+      <header class="header">
+        <div class="header-top">
+          <div class="search-bar">
+            <span class="material-icons">search</span>
+            <input type="search" placeholder="Search...">
+          </div>
+          <div class="user-actions">
+            <span class="material-icons">notifications</span>
+            <img src="https://api.dicebear.com/7.x/bottts/svg?seed=morgan" alt="Avatar" class="avatar avatar-sm">
+            <span class="user-name">Serhat Camadan</span>
+          </div>
+        </div>
+        <div class="header-bottom">
+          <div class="welcome">
+            <img src="https://api.dicebear.com/7.x/bottts/svg?seed=morgan" alt="Avatar" class="avatar avatar-lg">
+            <div>
+              <p class="welcome-text">Hi there,</p>
+              <h2 class="welcome-name">Serhat Camadan <span class="username">(@serhatcamadan)</span></h2>
+            </div>
+          </div>
+          <div class="header-buttons">
+            <button>New</button>
+            <button>Upload</button>
+            <button>Share</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Content Grid -->
+      <div class="content-grid">
+        <!-- Your Projects -->
+        <section class="projects-section">
+          <h2>Your Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="card-accent"></div>
+              <div class="card-content">
+                <h3>Super Cool Project</h3>
+                <p>Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin nibh erat, id facilisis felis accumsan nec.</p>
+                <div class="card-actions">
+                  <span class="material-icons">star_border</span>
+                  <span class="material-icons">visibility</span>
+                  <span class="material-icons">share</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="card-accent"></div>
+              <div class="card-content">
+                <h3>Less Cool Project</h3>
+                <p>Nullam condimentum ipsum ut lectus vehicula consectetur. Quisque sed dolor tincidunt, consectetur sapien et, facilisis dolor.</p>
+                <div class="card-actions">
+                  <span class="material-icons">star_border</span>
+                  <span class="material-icons">visibility</span>
+                  <span class="material-icons">share</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="card-accent"></div>
+              <div class="card-content">
+                <h3>Impossible App</h3>
+                <p>In hac habitasse platea dictumst. Vivamus dictum rutrum arcu, a placerat velit sagittis id.</p>
+                <div class="card-actions">
+                  <span class="material-icons">star_border</span>
+                  <span class="material-icons">visibility</span>
+                  <span class="material-icons">share</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="card-accent"></div>
+              <div class="card-content">
+                <h3>Easy Peasy App</h3>
+                <p>Etiam cursus eros ac efficitur fringilla. Vestibulum dignissim urna eget accumsan aliquam. Curabitur dignissim nisi in tortor commodo.</p>
+                <div class="card-actions">
+                  <span class="material-icons">star_border</span>
+                  <span class="material-icons">visibility</span>
+                  <span class="material-icons">share</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="card-accent"></div>
+              <div class="card-content">
+                <h3>Ad Blocker</h3>
+                <p>Quisque eget rutrum nisl. Nam augue justo, cursus vitae metus vel, pharetra hendrerit felis. Aliquam sed malesuada eros.</p>
+                <div class="card-actions">
+                  <span class="material-icons">star_border</span>
+                  <span class="material-icons">visibility</span>
+                  <span class="material-icons">share</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="card-accent"></div>
+              <div class="card-content">
+                <h3>Money Maker</h3>
+                <p>Praesent convallis, libero quis congue elementum, nunc ante faucibus sapien, ac scelerisque tortor purus sit amet ex.</p>
+                <div class="card-actions">
+                  <span class="material-icons">star_border</span>
+                  <span class="material-icons">visibility</span>
+                  <span class="material-icons">share</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Right Column: Announcements & Trending -->
+        <aside class="right-column">
+          <section class="announcements-section">
+            <h2>Announcements</h2>
+            <div class="announcements-card">
+              <div class="announcement-item">
+                <h4>Site Maintenance</h4>
+                <p>Vestibulum condimentum tellus lacus, in accumsan elit maximus ac. Donec hendrerit sodales congue.</p>
+              </div>
+              <div class="announcement-item">
+                <h4>Community Share Day</h4>
+                <p>Nam vel lectus tincidunt, rutrum nulla eu, ornare libero. Aliquam dictum accumsan porttitor.</p>
+              </div>
+              <div class="announcement-item">
+                <h4>Updated Privacy Policy</h4>
+                <p>Phasellus efficitur nisi eget elit consectetur, eget condimentum ante auctor. Cras fringilla sagittis sem in mattis.</p>
+              </div>
+            </div>
+          </section>
+          <section class="trending-section">
+            <h2>Trending</h2>
+            <div class="trending-card">
+              <div class="trending-item">
+                <img src="https://api.dicebear.com/7.x/bottts/svg?seed=tegan" alt="" class="trending-avatar">
+                <div>
+                  <span class="trending-handle">@tegan</span>
+                  <p class="trending-project">World Peace Builder</p>
+                </div>
+              </div>
+              <div class="trending-item">
+                <img src="https://api.dicebear.com/7.x/bottts/svg?seed=morgan" alt="" class="trending-avatar">
+                <div>
+                  <span class="trending-handle">@serhatcamadan</span>
+                  <p class="trending-project">Super Cool Project</p>
+                </div>
+              </div>
+              <div class="trending-item">
+                <img src="https://api.dicebear.com/7.x/bottts/svg?seed=kendall" alt="" class="trending-avatar">
+                <div>
+                  <span class="trending-handle">@kendall</span>
+                  <p class="trending-project">Life Changing App</p>
+                </div>
+              </div>
+              <div class="trending-item">
+                <img src="https://api.dicebear.com/7.x/bottts/svg?seed=alex" alt="" class="trending-avatar">
+                <div>
+                  <span class="trending-handle">@alex</span>
+                  <p class="trending-project">No Traffic Maker</p>
+                </div>
+              </div>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

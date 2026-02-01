@@ -1,0 +1,481 @@
+/* ===== CSS Variables ===== */
+:root {
+  --sidebar-bg: #1992d4;
+  --main-bg: #e2e8f0;
+  --card-bg: #ffffff;
+  --accent: #f0b429;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --radius: 8px;
+  --radius-lg: 12px;
+}
+
+/* ===== Reset & Base ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* ===== Main Dashboard Layout - CSS Grid ===== */
+.dashboard {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+}
+
+/* ===== Sidebar - Grid Item ===== */
+.sidebar {
+  grid-column: 1;
+  grid-row: 1 / -1;
+  background-color: var(--sidebar-bg);
+  color: white;
+  padding: 1.25rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* Sidebar Branding - Flexbox */
+.sidebar-branding {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.sidebar-branding .material-icons {
+  font-size: 2rem;
+}
+
+.sidebar-branding h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Sidebar Navigation - Flexbox Column */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.nav-primary {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.nav-secondary {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: 2rem;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius);
+  transition: background-color 0.2s;
+}
+
+.nav-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-item.active {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.nav-item .material-icons {
+  font-size: 1.4rem;
+  opacity: 0.9;
+}
+
+.nav-item a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* ===== Main Content - Grid Item ===== */
+.main-content {
+  grid-column: 2;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+  overflow: auto;
+}
+
+/* ===== Header - CSS Grid ===== */
+.header {
+  background-color: var(--card-bg);
+  padding: 1rem 2.5rem 1.5rem;
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+/* Header Top Row - Flexbox */
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+  max-width: 500px;
+}
+
+.search-bar .material-icons {
+  font-size: 1.5rem;
+  color: var(--text-secondary);
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  background-color: var(--main-bg);
+  padding: 0.5rem 1rem;
+  border-radius: 1rem;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.search-bar input:focus {
+  outline: 2px solid var(--sidebar-bg);
+  outline-offset: 2px;
+}
+
+.user-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.user-actions .material-icons {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.avatar {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-sm {
+  width: 40px;
+  height: 40px;
+}
+
+.avatar-lg {
+  width: 56px;
+  height: 56px;
+}
+
+.user-name {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+/* Header Bottom Row - Flexbox */
+.header-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.welcome {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.welcome-text {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.15rem;
+}
+
+.welcome-name {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.welcome-name .username {
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+
+.header-buttons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.header-buttons button {
+  background-color: var(--sidebar-bg);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.35rem;
+  border-radius: 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: filter 0.2s;
+}
+
+.header-buttons button:hover {
+  filter: brightness(1.1);
+}
+
+/* ===== Content Grid - CSS Grid ===== */
+.content-grid {
+  padding: 1.5rem 2.5rem 2rem;
+  background-color: var(--main-bg);
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 1.5rem;
+  align-content: start;
+}
+
+/* ===== Projects Section ===== */
+.projects-section h2 {
+  grid-column: 1 / -1;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.projects-grid {
+  grid-column: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+/* Project Cards */
+.project-card {
+  background-color: var(--card-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: 4px 1fr;
+  gap: 0;
+  min-height: 200px;
+  transition: box-shadow 0.2s;
+}
+
+.project-card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.card-accent {
+  background-color: var(--accent);
+  border-radius: var(--radius) 0 0 var(--radius);
+  grid-row: 1 / -1;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-left: 1rem;
+}
+
+.card-content h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.card-content p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+  flex: 1;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: auto;
+}
+
+.card-actions .material-icons {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.card-actions .material-icons:hover {
+  color: var(--sidebar-bg);
+}
+
+/* ===== Right Column - Flexbox ===== */
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  grid-column: 2;
+}
+
+/* Announcements */
+.announcements-section h2,
+.trending-section h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.announcements-card,
+.trending-card {
+  background-color: var(--card-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+}
+
+.announcement-item {
+  padding: 1rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.announcement-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.announcement-item:first-child {
+  padding-top: 0;
+}
+
+.announcement-item h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.announcement-item p {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+/* Trending */
+.trending-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 0;
+}
+
+.trending-item:first-child {
+  padding-top: 0;
+}
+
+.trending-item:last-child {
+  padding-bottom: 0;
+}
+
+.trending-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.trending-handle {
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: block;
+}
+
+.trending-project {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-top: 0.1rem;
+}
+
+/* ===== Responsive (Optional) ===== */
+@media (max-width: 1024px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .right-column {
+    grid-column: 1;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .announcements-section,
+  .trending-section {
+    flex: 1;
+    min-width: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    grid-column: 1;
+    grid-row: 1;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: 0;
+  }
+
+  .nav-secondary {
+    margin-top: 0;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header-top {
+    flex-wrap: wrap;
+  }
+
+  .header-bottom {
+    flex-wrap: wrap;
+  }
+}
